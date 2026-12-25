@@ -2,7 +2,7 @@
 
 131 questions asked in interviews for sales jobs, each with what a good answer shows. Written for the person being interviewed, one page a job.
 
-Say your answers out loud to an AI interviewer and get scored, free: [sales interview practice](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=interview-questions).
+Practice, free: [typed interview rounds](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=interview-questions) with an AI coach that plays the buyer or the hiring manager and scores each reply, and [a spoken cold call](https://salesjobs.now/cold-call-practice?utm_source=github&utm_medium=interview-questions) with a buyer who answers by voice.
 
 | Job | Questions |
 |---|---|

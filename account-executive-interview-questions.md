@@ -2,7 +2,7 @@
 
 15 questions interviewers ask, each with what a good answer shows. Answer out loud before you read on.
 
-Say them to an AI interviewer and get scored, free: [sales interview practice](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=interview-questions).
+Practice, free: [typed interview rounds](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=interview-questions) with an AI coach that plays the buyer or the hiring manager and scores each reply, and [a spoken cold call](https://salesjobs.now/cold-call-practice?utm_source=github&utm_medium=interview-questions) with a buyer who answers by voice.
 
 ## Your numbers
 
