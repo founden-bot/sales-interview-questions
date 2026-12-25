@@ -84,6 +84,6 @@ Listen and learn the team, customers and data first; fix one or two urgent thing
 
 ---
 
-The whole guide, with how to prepare and what today's job postings ask for: [Sales manager interview guide](https://salesjobs.now/learn/sales-manager-interview-questions?utm_source=github&utm_medium=interview-questions).
+The whole guide, with how to prepare and what today's job postings ask for: [sales manager interview guide](https://salesjobs.now/learn/sales-manager-interview-questions?utm_source=github&utm_medium=interview-questions).
 
 [Questions for the other sales jobs](README.md)

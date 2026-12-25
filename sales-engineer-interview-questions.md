@@ -84,6 +84,6 @@ A number, and a method based on deal size, stage and likelihood rather than who 
 
 ---
 
-The whole guide, with how to prepare and what today's job postings ask for: [Sales engineer interview guide](https://salesjobs.now/learn/sales-engineer-interview-questions?utm_source=github&utm_medium=interview-questions).
+The whole guide, with how to prepare and what today's job postings ask for: [sales engineer interview guide](https://salesjobs.now/learn/sales-engineer-interview-questions?utm_source=github&utm_medium=interview-questions).
 
 [Questions for the other sales jobs](README.md)

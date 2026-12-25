@@ -84,6 +84,6 @@ Start the process early, know your company's standard terms and where you can mo
 
 ---
 
-The whole guide, with how to prepare and what today's job postings ask for: [Account executive interview guide](https://salesjobs.now/learn/account-executive-interview-questions?utm_source=github&utm_medium=interview-questions).
+The whole guide, with how to prepare and what today's job postings ask for: [account executive interview guide](https://salesjobs.now/learn/account-executive-interview-questions?utm_source=github&utm_medium=interview-questions).
 
 [Questions for the other sales jobs](README.md)

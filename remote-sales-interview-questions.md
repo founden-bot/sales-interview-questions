@@ -46,6 +46,6 @@ Know your activity numbers, and what converted.
 
 ---
 
-The whole guide, with how to prepare and what today's job postings ask for: [Remote sales jobs interview guide](https://salesjobs.now/learn/remote-sales-interview-questions?utm_source=github&utm_medium=interview-questions).
+The whole guide, with how to prepare and what today's job postings ask for: [remote sales interview guide](https://salesjobs.now/learn/remote-sales-interview-questions?utm_source=github&utm_medium=interview-questions).
 
 [Questions for the other sales jobs](README.md)

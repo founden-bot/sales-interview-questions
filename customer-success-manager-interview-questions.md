@@ -66,6 +66,6 @@ A clear account of the hand-offs and how credit was shared. [Account manager vs 
 
 ---
 
-The whole guide, with how to prepare and what today's job postings ask for: [Customer success manager interview guide](https://salesjobs.now/learn/customer-success-manager-interview-questions?utm_source=github&utm_medium=interview-questions).
+The whole guide, with how to prepare and what today's job postings ask for: [customer success manager interview guide](https://salesjobs.now/learn/customer-success-manager-interview-questions?utm_source=github&utm_medium=interview-questions).
 
 [Questions for the other sales jobs](README.md)

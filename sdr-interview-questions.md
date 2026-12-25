@@ -98,6 +98,6 @@ A short written summary: who, what problem, why now, and what was promised.
 
 ---
 
-The whole guide, with how to prepare and what today's job postings ask for: [Sales development representative interview guide](https://salesjobs.now/learn/sdr-interview-questions?utm_source=github&utm_medium=interview-questions).
+The whole guide, with how to prepare and what today's job postings ask for: [sales development representative interview guide](https://salesjobs.now/learn/sdr-interview-questions?utm_source=github&utm_medium=interview-questions).
 
 [Questions for the other sales jobs](README.md)

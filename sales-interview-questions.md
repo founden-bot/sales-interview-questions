@@ -204,6 +204,6 @@ The moment you realised you enjoyed persuading and serving customers, and the re
 
 ---
 
-The whole guide, with how to prepare and what today's job postings ask for: [Any sales job interview guide](https://salesjobs.now/learn/sales-interview-questions?utm_source=github&utm_medium=interview-questions).
+The whole guide, with how to prepare and what today's job postings ask for: [sales interview guide](https://salesjobs.now/learn/sales-interview-questions?utm_source=github&utm_medium=interview-questions).
 
 [Questions for the other sales jobs](README.md)

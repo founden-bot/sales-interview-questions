@@ -70,6 +70,6 @@ The therapy areas or products you know, and how you keep current. [How to become
 
 ---
 
-The whole guide, with how to prepare and what today's job postings ask for: [Account manager interview guide](https://salesjobs.now/learn/account-manager-interview-questions?utm_source=github&utm_medium=interview-questions).
+The whole guide, with how to prepare and what today's job postings ask for: [account manager interview guide](https://salesjobs.now/learn/account-manager-interview-questions?utm_source=github&utm_medium=interview-questions).
 
 [Questions for the other sales jobs](README.md)
