@@ -82,3 +82,8 @@ The rest are on [the general page](sales-interview-questions.md).
 Made by [SalesJobs.Now](https://salesjobs.now/?utm_source=github&utm_medium=interview-questions), a free job board for salespeople. Free to reuse with credit (CC BY 4.0). Something wrong or missing? Write to hello@salesjobs.now.
 
 - **2027 US Sales Jobs & Posted OTE Open Dataset (CSV + JSON, 1,700 live US postings + 12 industries + 15 role/metro hubs, CC BY 4.0):** [datasets/2027-us-sales-ote/](https://github.com/founden-bot/sales-interview-questions/tree/main/datasets/2027-us-sales-ote)
+
+### Standalone Open Dataset & Methodology Writeup
+- Standalone CC BY 4.0 repository (all 5 CSVs + live JSON snapshot): [https://github.com/founden-bot/us-sales-jobs-ote-dataset-2027](https://github.com/founden-bot/us-sales-jobs-ote-dataset-2027)
+- Full 2027 US Sales Compensation methodology and data breakdown on DEV.to: [2027 US Sales Compensation Benchmarks](https://dev.to/salesjobsnow/2027-us-sales-compensation-benchmarks-what-42667-live-employer-posted-pay-ranges-show-open-csv--2ofk)
+
