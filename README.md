@@ -67,6 +67,12 @@ The feedback, what you changed, the result.
 
 The rest are on [the general page](sales-interview-questions.md).
 
+## 2027 pay, career-switcher & offer-verification references
+
+- [2027 US Sales Base, OTE & Commission Accelerator Benchmarks](2027-sales-ote-commission-benchmarks.md)
+- [2027 Entry-Level Remote SaaS SDR Career-Switcher Benchmark](remote-sdr-career-switcher-benchmark-2027.md)
+- [Fake Sales Job Offer & Recruiter Red-Flag Checklist (2027)](fake-sales-job-red-flags-checklist.md)
+
 ## Before the interview
 
 - [Cold call script, part by part](https://salesjobs.now/learn/cold-call-script?utm_source=github&utm_medium=interview-questions)
