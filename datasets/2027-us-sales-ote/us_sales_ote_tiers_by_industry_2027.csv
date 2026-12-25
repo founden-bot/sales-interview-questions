@@ -1,0 +1,49 @@
+industry_slug,industry_name,seniority_level,base_range_usd,ote_range_usd,quota_and_accelerator,hub_url
+enterprise-ai-saas,Enterprise AI SaaS,AI SDR / BDR,$70k - $85k,$100k - $125k,15-20 SAOs/qtr | 1.25x,https://salesjobs.now/industries/enterprise-ai-saas
+enterprise-ai-saas,Enterprise AI SaaS,Mid-Market AI AE,$110k - $135k,$220k - $270k,4.5x OTE | 1.5x-2.0x,https://salesjobs.now/industries/enterprise-ai-saas
+enterprise-ai-saas,Enterprise AI SaaS,Enterprise AI AE,$155k - $195k,$310k - $390k,5.0x OTE | 1.5x-2.5x,https://salesjobs.now/industries/enterprise-ai-saas
+enterprise-ai-saas,Enterprise AI SaaS,Strategic / Principal AE,$185k - $225k,$370k - $450k+,5.5x OTE | 2.0x-3.0x,https://salesjobs.now/industries/enterprise-ai-saas
+cybersecurity-saas,Cybersecurity SaaS,Security BDR / SDR,$68k - $82k,$95k - $120k,16-22 SAOs/qtr | 1.25x,https://salesjobs.now/industries/cybersecurity-saas
+cybersecurity-saas,Cybersecurity SaaS,Commercial Security AE,$105k - $130k,$210k - $260k,4.5x OTE | 1.5x-2.0x,https://salesjobs.now/industries/cybersecurity-saas
+cybersecurity-saas,Cybersecurity SaaS,Enterprise Security AE,$155k - $185k,$310k - $370k,5.0x OTE | 1.5x-2.5x,https://salesjobs.now/industries/cybersecurity-saas
+cybersecurity-saas,Cybersecurity SaaS,Major / Global Accounts,$180k - $215k,$360k - $430k+,5.5x OTE | 2.0x-2.5x,https://salesjobs.now/industries/cybersecurity-saas
+medical-device,Medical Device,Associate / Clinical Rep,$65k - $85k,$90k - $125k,70/30 split | 1.25x,https://salesjobs.now/industries/medical-device
+medical-device,Medical Device,Territory Manager,$95k - $125k,$190k - $265k,50/50 split | 1.5x-2.0x,https://salesjobs.now/industries/medical-device
+medical-device,Medical Device,Surgical / Spine Rep,$110k - $145k,$240k - $340k,Uncapped growth | 2.0x+,https://salesjobs.now/industries/medical-device
+medical-device,Medical Device,Capital Equipment Rep,$125k - $160k,$260k - $375k+,Unit + pull-through | 2.0x,https://salesjobs.now/industries/medical-device
+fintech-payments,Fintech & Payments,Fintech SDR / BDR,$65k - $80k,$92k - $115k,Monthly SQLs | 1.25x,https://salesjobs.now/industries/fintech-payments
+fintech-payments,Fintech & Payments,Mid-Market Payments AE,$100k - $125k,$200k - $250k,4.5x OTE | 1.5x-2.0x,https://salesjobs.now/industries/fintech-payments
+fintech-payments,Fintech & Payments,Enterprise Fintech AE,$145k - $180k,$290k - $360k,5.0x OTE | 1.5x-2.5x,https://salesjobs.now/industries/fintech-payments
+fintech-payments,Fintech & Payments,Strategic Financial Inst.,$175k - $210k,$350k - $420k+,5.5x OTE | 2.0x-2.5x,https://salesjobs.now/industries/fintech-payments
+cloud-devtools,Cloud & DevTools,DevTools SDR / BDR,$68k - $82k,$95k - $118k,PLG + outbound | 1.25x,https://salesjobs.now/industries/cloud-devtools
+cloud-devtools,Cloud & DevTools,Commercial Cloud AE,$105k - $130k,$210k - $260k,4.5x OTE | 1.5x-2.0x,https://salesjobs.now/industries/cloud-devtools
+cloud-devtools,Cloud & DevTools,Enterprise Cloud AE,$150k - $185k,$300k - $370k,5.0x OTE | 1.5x-2.5x,https://salesjobs.now/industries/cloud-devtools
+cloud-devtools,Cloud & DevTools,Senior Solutions Engineer,$160k - $195k,$220k - $270k,75/25 split | 1.5x-2.0x,https://salesjobs.now/industries/cloud-devtools
+biotech-pharma,Biotech & Pharma,Primary Care Pharma Rep,$75k - $95k,$105k - $135k,70/30 split | 1.25x,https://salesjobs.now/industries/biotech-pharma
+biotech-pharma,Biotech & Pharma,Specialty / Hospital Rep,$105k - $135k,$155k - $205k,70/30 split | 1.5x,https://salesjobs.now/industries/biotech-pharma
+biotech-pharma,Biotech & Pharma,Oncology / Rare Biotech,$145k - $185k,$215k - $285k,70/30 + RSUs | 1.75x,https://salesjobs.now/industries/biotech-pharma
+biotech-pharma,Biotech & Pharma,Key Account Director,$170k - $210k,$250k - $330k+,65/35 + LTI | 2.0x,https://salesjobs.now/industries/biotech-pharma
+vertical-erp-saas,Vertical ERP SaaS,Vertical SaaS SDR,$60k - $75k,$85k - $110k,Monthly demos | 1.25x,https://salesjobs.now/industries/vertical-erp-saas
+vertical-erp-saas,Vertical ERP SaaS,Mid-Market ERP AE,$95k - $120k,$190k - $240k,4.5x OTE | 1.5x-2.0x,https://salesjobs.now/industries/vertical-erp-saas
+vertical-erp-saas,Vertical ERP SaaS,Enterprise ERP AE,$140k - $175k,$280k - $350k,5.0x OTE | 1.5x-2.5x,https://salesjobs.now/industries/vertical-erp-saas
+vertical-erp-saas,Vertical ERP SaaS,Enterprise Solutions Dir.,$165k - $200k,$330k - $400k+,5.5x OTE | 2.0x-2.5x,https://salesjobs.now/industries/vertical-erp-saas
+commercial-solar,Commercial Solar,Energy Inside Sales / BDR,$55k - $70k,$85k - $115k,Qualified sites | 1.25x,https://salesjobs.now/industries/commercial-solar
+commercial-solar,Commercial Solar,C&I Solar Account Exec,$85k - $115k,$175k - $250k,Per-watt / PPA | 1.5x-2.0x,https://salesjobs.now/industries/commercial-solar
+commercial-solar,Commercial Solar,Senior Energy Originator,$120k - $155k,$250k - $360k,MW closed | 2.0x uncapped,https://salesjobs.now/industries/commercial-solar
+commercial-solar,Commercial Solar,VP / Dir. Commercial Solar,$150k - $190k,$300k - $425k+,Portfolio MW | 2.0x+,https://salesjobs.now/industries/commercial-solar
+freight-logistics,Freight & Logistics,Freight Sales Rep / BDR,$55k - $70k,$85k - $125k,Gross margin % | 1.25x,https://salesjobs.now/industries/freight-logistics
+freight-logistics,Freight & Logistics,3PL Account Executive,$80k - $110k,$160k - $240k,Uncapped margin | 1.5x-2.0x,https://salesjobs.now/industries/freight-logistics
+freight-logistics,Freight & Logistics,Enterprise Supply Chain AE,$120k - $155k,$240k - $325k,5.0x OTE | 1.5x-2.5x,https://salesjobs.now/industries/freight-logistics
+freight-logistics,Freight & Logistics,Global Logistics Director,$155k - $190k,$300k - $400k+,Book margin | 2.0x+,https://salesjobs.now/industries/freight-logistics
+industrial-robotics,Industrial Robotics,Automation Sales Engineer,$90k - $115k,$130k - $170k,70/30 split | 1.25x,https://salesjobs.now/industries/industrial-robotics
+industrial-robotics,Industrial Robotics,Regional Robotics AE,$115k - $145k,$215k - $275k,55/45 split | 1.5x-2.0x,https://salesjobs.now/industries/industrial-robotics
+industrial-robotics,Industrial Robotics,Enterprise Automation AE,$145k - $180k,$285k - $360k,5.0x OTE | 1.5x-2.5x,https://salesjobs.now/industries/industrial-robotics
+industrial-robotics,Industrial Robotics,Strategic OEM / Fleet Dir.,$170k - $205k,$340k - $430k+,Multi-site RaaS | 2.0x+,https://salesjobs.now/industries/industrial-robotics
+govtech-defense,GovTech & Defense,Public Sector SDR / BDR,$68k - $82k,$95k - $120k,Agency SAOs | 1.25x,https://salesjobs.now/industries/govtech-defense
+govtech-defense,GovTech & Defense,SLED Account Executive,$115k - $140k,$230k - $280k,4.5x OTE | 1.5x-2.0x,https://salesjobs.now/industries/govtech-defense
+govtech-defense,GovTech & Defense,Federal / DoD AE,$155k - $190k,$310k - $380k,5.0x OTE | 1.5x-2.5x,https://salesjobs.now/industries/govtech-defense
+govtech-defense,GovTech & Defense,Strategic Defense Dir.,$185k - $220k,$370k - $450k+,Multi-year IDIQ | 2.0x-2.5x,https://salesjobs.now/industries/govtech-defense
+executive-staffing,Executive Staffing,Staffing Account Coord.,$55k - $70k,$85k - $115k,Spread / placement | 1.25x,https://salesjobs.now/industries/executive-staffing
+executive-staffing,Executive Staffing,Technical Staffing AE,$80k - $110k,$170k - $250k,Weekly GP spread | 1.5x-2.0x,https://salesjobs.now/industries/executive-staffing
+executive-staffing,Executive Staffing,Enterprise Staffing / RPO,$120k - $155k,$240k - $330k,Retainer + GP | 1.5x-2.5x,https://salesjobs.now/industries/executive-staffing
+executive-staffing,Executive Staffing,Managing Partner / VP BD,$160k - $200k,$320k - $450k+,Fee share | 2.0x+ uncapped,https://salesjobs.now/industries/executive-staffing
