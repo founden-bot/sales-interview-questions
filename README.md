@@ -1,0 +1,76 @@
+# Sales interview questions and answers
+
+125 questions asked in interviews for sales jobs, each with what a good answer shows. Written for the person being interviewed, one page a job.
+
+Say your answers out loud to an AI interviewer and get scored, free: [sales interview practice](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=interview-questions).
+
+| Job | Questions |
+|---|---|
+| [Sales development representative (SDR, BDR)](sdr-interview-questions.md) | 18 |
+| [Account executive](account-executive-interview-questions.md) | 15 |
+| [Account manager](account-manager-interview-questions.md) | 12 |
+| [Customer success manager](customer-success-manager-interview-questions.md) | 11 |
+| [Sales engineer](sales-engineer-interview-questions.md) | 15 |
+| [Sales manager](sales-manager-interview-questions.md) | 15 |
+| [Remote sales jobs](remote-sales-interview-questions.md) | 9 |
+| [Any sales job](sales-interview-questions.md) | 39 |
+
+## The questions most jobs share
+
+### Tell me about yourself.
+
+Give a two-minute version that ends with why this job: where you are, one or two results, and what you want next. A salesperson who cannot sell their own story in two minutes worries recruiters.
+
+### Why are you looking?
+
+Be honest and forward-looking: the next step you want (a bigger territory, a new segment, a closing seat), not complaints about your current employer.
+
+### Why this company?
+
+Name something specific: the product's buyers, a customer story, the market it sells into, a growth signal. Its job postings for other sales roles tell you how it sells.
+
+### What are your compensation expectations?
+
+Give a range for OTE and say what base you need. If you have not seen the plan, say you are flexible on the split and want to understand the quota. Postings on [SalesJobs.Now](https://salesjobs.now/?utm_source=github&utm_medium=interview-questions) show the pay each employer published, so check what similar seats post before the call.
+
+### What is your current quota and attainment?
+
+Give the facts: the quota, the attainment for the last two or three periods, and one sentence of context if a period was weak.
+
+### When could you start, and what else are you interviewing for?
+
+Give a real start date. It is fine to say you are in other processes; it often speeds things up.
+
+### Tell me about your biggest deal.
+
+The size, the buyer, the length of the cycle, what you did that mattered, what you would repeat.
+
+### Tell me about a deal you lost.
+
+Why it was lost, what you learned, what you changed afterwards.
+
+### Tell me about a time you missed your number.
+
+The facts, the cause, and the specific change that improved the next period.
+
+### How do you build pipeline?
+
+Your channels, your weekly activity, your conversion at each step.
+
+### Tell me about a difficult customer.
+
+What made it hard, how you kept the relationship, the outcome.
+
+### Tell me about feedback you received and acted on.
+
+The feedback, what you changed, the result.
+
+The rest are on [the general page](sales-interview-questions.md).
+
+## Before the interview
+
+- [Cold call script, part by part](https://salesjobs.now/learn/cold-call-script?utm_source=github&utm_medium=interview-questions)
+- [Sell me this pen: how to answer](https://salesjobs.now/learn/sell-me-this-pen?utm_source=github&utm_medium=interview-questions)
+- [Open sales jobs, read from the companies' own careers pages](https://salesjobs.now/?utm_source=github&utm_medium=interview-questions)
+
+Made by [SalesJobs.Now](https://salesjobs.now/?utm_source=github&utm_medium=interview-questions), a free job board for salespeople. Free to reuse with credit (CC BY 4.0). Something wrong or missing? Write to hello@salesjobs.now.
