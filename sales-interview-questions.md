@@ -1,6 +1,6 @@
 # General sales interview questions and answers
 
-39 questions interviewers ask, each with what a good answer shows. Answer out loud before you read on.
+45 questions interviewers ask, each with what a good answer shows. Answer out loud before you read on.
 
 Say them to an AI interviewer and get scored, free: [sales interview practice](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=interview-questions).
 
@@ -175,6 +175,32 @@ Inspection of deals, a method, accuracy.
 ### Tell me about a rep you had to let go.
 
 Fairness, documentation, what you learned.
+
+## Hard questions about your background
+
+### Why did you leave after eight months?
+
+What happened (a layoff, a change of territory, a product that did not fit the market), what you learned, why this role is different.
+
+### What did you do during this gap?
+
+The reason in one sentence (care, health, study, a search), anything you kept up, readiness now.
+
+### Were you laid off?
+
+Yes or no, and the scale of it if it was a wider reduction; layoffs in sales are common and rarely held against a candidate.
+
+### You missed quota last year. Why?
+
+The facts, the cause, the change you made, the trend since.
+
+### You've never sold this kind of product. Why would you succeed?
+
+The parts of the job that transfer (the buyer, the cycle, the deal size), and how you would close the gap in the first 30 days.
+
+### You're coming from a different career. Why sales?
+
+The moment you realised you enjoyed persuading and serving customers, and the results that show you can.
 
 ---
 

@@ -1,6 +1,6 @@
 # Sales interview questions and answers
 
-125 questions asked in interviews for sales jobs, each with what a good answer shows. Written for the person being interviewed, one page a job.
+131 questions asked in interviews for sales jobs, each with what a good answer shows. Written for the person being interviewed, one page a job.
 
 Say your answers out loud to an AI interviewer and get scored, free: [sales interview practice](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=interview-questions).
 
@@ -13,7 +13,7 @@ Say your answers out loud to an AI interviewer and get scored, free: [sales inte
 | [Sales engineer](sales-engineer-interview-questions.md) | 15 |
 | [Sales manager](sales-manager-interview-questions.md) | 15 |
 | [Remote sales jobs](remote-sales-interview-questions.md) | 9 |
-| [Any sales job](sales-interview-questions.md) | 39 |
+| [Any sales job](sales-interview-questions.md) | 45 |
 
 ## The questions most jobs share
 
