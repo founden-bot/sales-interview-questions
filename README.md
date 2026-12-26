@@ -87,3 +87,7 @@ Made by [SalesJobs.Now](https://salesjobs.now/?utm_source=github&utm_medium=inte
 - Standalone CC BY 4.0 repository (all 5 CSVs + live JSON snapshot): [https://github.com/founden-bot/us-sales-jobs-ote-dataset-2027](https://github.com/founden-bot/us-sales-jobs-ote-dataset-2027)
 - Full 2027 US Sales Compensation methodology and data breakdown on DEV.to: [2027 US Sales Compensation Benchmarks](https://dev.to/salesjobsnow/2027-us-sales-compensation-benchmarks-what-42667-live-employer-posted-pay-ranges-show-open-csv--2ofk)
 
+### 2027 Quota Benchmarks, Live US/Remote Sales Role Hubs & MCP Server
+- **2027 US Sales Quota, Split, Ramp & Draw Benchmarks (47,407 live US postings, CC BY 4.0):** [Interactive report](https://salesjobs.now/sales-quota-benchmarks) | [Live JSON](https://salesjobs.now/sales-quota-benchmarks.json) | [2027 OTE Calculator](https://salesjobs.now/tools/sales-ote-calculator)
+- **Live US & Remote Role Hubs:** [Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs) | [Enterprise SaaS AE](https://salesjobs.now/roles/enterprise-saas-ae) | [Medical Device Sales](https://salesjobs.now/roles/medical-device-sales) | [SDR / BDR](https://salesjobs.now/roles/sdr-bdr) | [Solutions Engineer](https://salesjobs.now/roles/solutions-engineer)
+- **AI Assistant MCP Server (`now.salesjobs/mcp` v2.6.0):** [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/now.salesjobs%2Fmcp/versions) | Streamable HTTP endpoint: `https://salesjobs.now/api/mcp`
