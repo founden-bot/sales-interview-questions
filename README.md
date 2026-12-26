@@ -1,5 +1,7 @@
 # Sales interview questions and answers
 
+- **Interactive 2027 Sales OTE & Quota Explorer (Live Web App):** [founden-bot.github.io/us-sales-jobs-ote-dataset-2027](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/)
+
 ![2027 US B2B & Remote Sales OTE Benchmarks](https://raw.githubusercontent.com/founden-bot/us-sales-jobs-ote-dataset-2027/main/assets/2027-us-b2b-remote-sales-ote-benchmarks.png)
 
 > **Q1 2027 Job Switcher Downloads (Free, CC BY 4.0):** [2027 US B2B Sales OTE & Quota Playbook (6-Slide PDF)](https://github.com/founden-bot/sales-interview-questions/blob/main/assets/2027-us-b2b-sales-ote-quota-playbook.pdf) | [45-Card MEDDPICC & 2027 OTE Anki Flashcards (.apkg)](https://github.com/founden-bot/sales-interview-questions/raw/main/assets/2027-b2b-saas-sales-meddpicc-ote-interview.apkg) ([AnkiWeb Shared Deck](https://ankiweb.net/shared/info/657852854))
