@@ -99,3 +99,8 @@ Made by [SalesJobs.Now](https://salesjobs.now/?utm_source=github&utm_medium=inte
 - **2027 US Sales Quota, Split, Ramp & Draw Benchmarks (47,407 live US postings, CC BY 4.0):** [Interactive report](https://salesjobs.now/sales-quota-benchmarks) | [Live JSON](https://salesjobs.now/sales-quota-benchmarks.json) | [2027 OTE Calculator](https://salesjobs.now/tools/sales-ote-calculator)
 - **Live US & Remote Role Hubs:** [Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs) | [Enterprise SaaS AE](https://salesjobs.now/roles/enterprise-saas-ae) | [Medical Device Sales](https://salesjobs.now/roles/medical-device-sales) | [SDR / BDR](https://salesjobs.now/roles/sdr-bdr) | [Solutions Engineer](https://salesjobs.now/roles/solutions-engineer)
 - **AI Assistant MCP Server (`now.salesjobs/mcp` v2.6.0):** [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/now.salesjobs%2Fmcp/versions) | Streamable HTTP endpoint: `https://salesjobs.now/api/mcp`
+
+## Live Q1 2027 US & Europe B2B Sales Jobs + Free Claude/Perplexity MCP
+
+- **140 Curated Live US, UK, Germany, Netherlands, France, Spain & Ireland B2B Sales Roles (171,752 total live):** [Interactive Explorer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html) | [Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=interview_readme) | [Sales Jobs in Europe](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=interview_readme)
+- **Free Zero-Auth MCP Server for Claude, Perplexity & Cursor:** `https://salesjobs.now/api/mcp` ([Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SalesJobs.Now&connectorUrl=https%3A%2F%2Fsalesjobs.now%2Fapi%2Fmcp))
