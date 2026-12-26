@@ -1,5 +1,11 @@
 # Sales interview questions and answers
 
+![2027 US B2B & Remote Sales OTE Benchmarks](https://raw.githubusercontent.com/founden-bot/us-sales-jobs-ote-dataset-2027/main/assets/2027-us-b2b-remote-sales-ote-benchmarks.png)
+
+> **Q1 2027 Job Switcher Downloads (Free, CC BY 4.0):** [2027 US B2B Sales OTE & Quota Playbook (6-Slide PDF)](https://github.com/founden-bot/sales-interview-questions/blob/main/assets/2027-us-b2b-sales-ote-quota-playbook.pdf) | [45-Card MEDDPICC & 2027 OTE Anki Flashcards (.apkg)](https://github.com/founden-bot/sales-interview-questions/raw/main/assets/2027-b2b-saas-sales-meddpicc-ote-interview.apkg)
+> **Live Tools & Remote Roles:** [16,651+ Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook) | [2027 Quota Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook) | [Interactive OTE Calculator](https://salesjobs.now/tools/sales-ote-calculator?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook) | [Resume & Mock Interview Tools](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook)
+
+
 131 questions asked in interviews for sales jobs, each with what a good answer shows. Written for the person being interviewed, one page a job.
 
 Practice, free: [typed interview rounds](https://salesjobs.now/sales-interview-practice?utm_source=github&utm_medium=interview-questions) with an AI coach that plays the buyer or the hiring manager and scores each reply, and [a spoken cold call](https://salesjobs.now/cold-call-practice?utm_source=github&utm_medium=interview-questions) with a buyer who answers by voice.
