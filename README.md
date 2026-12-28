@@ -1,11 +1,13 @@
 # Sales interview questions and answers
 
+**Practise with a current US job description** · [SDR & BDR](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=sdr) · [Account executive](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=ae) · [Enterprise AE](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=enterprise) · [Sales engineer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=se)
+
 - **Interactive 2027 Sales OTE & Quota Explorer (Live Web App):** [founden-bot.github.io/us-sales-jobs-ote-dataset-2027](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/)
 
 ![2027 US B2B & Remote Sales OTE Benchmarks](https://raw.githubusercontent.com/founden-bot/us-sales-jobs-ote-dataset-2027/main/assets/2027-us-b2b-remote-sales-ote-benchmarks.png)
 
 > **Q1 2027 Job Switcher Downloads (Free, CC BY 4.0):** [2027 US B2B Sales OTE & Quota Playbook (6-Slide PDF)](https://github.com/founden-bot/sales-interview-questions/blob/main/assets/2027-us-b2b-sales-ote-quota-playbook.pdf) | [45-Card MEDDPICC & 2027 OTE Anki Flashcards (.apkg)](https://github.com/founden-bot/sales-interview-questions/raw/main/assets/2027-b2b-saas-sales-meddpicc-ote-interview.apkg) ([AnkiWeb Shared Deck](https://ankiweb.net/shared/info/657852854))
-> **Live Tools & Remote Roles:** [16,651+ Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook) | [2027 Quota Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook) | [Interactive OTE Calculator](https://salesjobs.now/tools/sales-ote-calculator?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook) | [Resume & Mock Interview Tools](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook)
+> **Live Tools & Remote Roles:** [Remote sales jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook) | [2027 Quota Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook) | [Interactive OTE Calculator](https://salesjobs.now/tools/sales-ote-calculator?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook) | [Resume & Mock Interview Tools](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=interview_repo&utm_campaign=q1_2027_playbook)
 
 
 131 questions asked in interviews for sales jobs, each with what a good answer shows. Written for the person being interviewed, one page a job.
@@ -100,7 +102,7 @@ Made by [SalesJobs.Now](https://salesjobs.now/?utm_source=github&utm_medium=inte
 - **Live US & Remote Role Hubs:** [Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs) | [Enterprise SaaS AE](https://salesjobs.now/roles/enterprise-saas-ae) | [Medical Device Sales](https://salesjobs.now/roles/medical-device-sales) | [SDR / BDR](https://salesjobs.now/roles/sdr-bdr) | [Solutions Engineer](https://salesjobs.now/roles/solutions-engineer)
 - **AI Assistant MCP Server (`now.salesjobs/mcp` v2.6.0):** [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/now.salesjobs%2Fmcp/versions) | Streamable HTTP endpoint: `https://salesjobs.now/api/mcp`
 
-## Live Q1 2027 US & Europe B2B Sales Jobs + Free Claude/Perplexity MCP
+## Remote sales jobs in the US and Europe
 
-- **140 Curated Live US, UK, Germany, Netherlands, France, Spain & Ireland B2B Sales Roles (171,752 total live):** [Interactive Explorer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html) | [Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=interview_readme) | [Sales Jobs in Europe](https://salesjobs.now/sales-jobs-in-europe?utm_source=github&utm_medium=interview_readme)
+- [Find remote jobs in seven countries](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html). Filter by role and download the latest openings.
 - **Free Zero-Auth MCP Server for Claude, Perplexity & Cursor:** `https://salesjobs.now/api/mcp` ([Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=SalesJobs.Now&connectorUrl=https%3A%2F%2Fsalesjobs.now%2Fapi%2Fmcp))
