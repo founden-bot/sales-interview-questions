@@ -44,6 +44,16 @@ They want to hear that every opportunity has a next step and a date.
 
 Know your activity numbers, and what converted.
 
+## Questions to ask a remote employer
+
+1. **Is the role remote everywhere, or remote within certain states or time zones?** Many remote postings are limited by payroll or territory.
+2. **How often, if ever, does the team meet in person, and who pays for travel?**
+3. **How is the territory or the lead flow split between remote and office sellers?**
+4. **What share of remote reps reached quota last year, compared with office reps?**
+5. **How does the manager run one-to-ones, deal reviews and coaching?**
+
+For a US search, [match your home base to the customer territory](https://salesjobs.now/remote-sales-jobs/territory-manager?utm_source=github&utm_medium=territory_guide&utm_campaign=experienced_territory#territories) before the call. If the posting says a city is preferred, ask whether your own address qualifies and how often you’ll travel there.
+
 ---
 
 The whole guide, with how to prepare and what today's job postings ask for: [remote sales interview guide](https://salesjobs.now/learn/remote-sales-interview-questions?utm_source=github&utm_medium=interview-questions).
