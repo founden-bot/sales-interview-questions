@@ -63,10 +63,13 @@ The therapy areas or products you know, and how you keep current. [How to become
 ## Questions to ask them
 
 - What is the account manager measured on: renewals, net retention, expansion bookings?
-- How many accounts are in a book, and how were they assigned?
+- Which accounts would I inherit on my first day? How many placed an order last quarter?
+- Which renewals are due during my first 90 days, and which of those customers have already given notice?
 - Who owns new deals inside existing accounts: account managers or account executives?
 - How is the variable paid, and what share of pay is it?
 - What does success look like in the first six months?
+
+Compare sales jobs with a book of business before you interview. Ask for the number of paying customers in the handover and the number of prospects still to win. [Browse account manager jobs](https://salesjobs.now/roles/account-management?utm_source=github&utm_medium=interview-questions&utm_campaign=account_books&utm_content=account-manager#books).
 
 ---
 

@@ -59,10 +59,13 @@ A clear account of the hand-offs and how credit was shared. [Account manager vs 
 ## Questions to ask them
 
 - What is the customer success team measured on: adoption and health, gross retention, net retention, or expansion?
-- How many accounts does each CSM own, and of what size?
+- How many accounts would I take over, and how much recurring revenue do they represent?
+- If a renewal is already at risk when I join, how does it count toward my target?
 - Who owns renewals and upsells, and how is credit shared?
 - What does the bonus pay on, and how often?
 - How do customer success and support split the work?
+
+When you compare roles serving existing customers, check who owns contract negotiations before counting an expansion toward your bonus. [Browse customer success manager jobs](https://salesjobs.now/roles/customer-success?utm_source=github&utm_medium=interview-questions&utm_campaign=account_books&utm_content=customer-success-manager#books).
 
 ---
 

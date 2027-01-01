@@ -79,10 +79,13 @@ Start the process early, know your company's standard terms and where you can mo
 - What share of the team reached quota last year, and what did the top performers do differently?
 - How is quota set, and how much pipeline does marketing or sales development provide versus what I source?
 - What does the ramp look like: reduced quota, a guarantee, and for how many months?
-- How is the territory defined, and has it changed hands recently?
+- How much of last year’s territory revenue came from customers I would actually inherit?
+- If I bring in a former customer, who gets credit if another rep already covers that account?
 - Is commission paid on bookings or revenue, monthly or quarterly, and are there accelerators above target?
 
 For a [remote US sales territory](https://salesjobs.now/remote-sales-jobs/territory-manager?utm_source=github&utm_medium=territory_guide&utm_campaign=experienced_territory#territories), ask which named accounts stay with another rep. Use last year’s sales from the accounts you would actually inherit to judge the quota.
+
+If you already manage a client base, check which roles ask you to bring your book. Describe your results by industry and deal size without sharing a customer list. [Browse account executive jobs](https://salesjobs.now/roles/account-executive?utm_source=github&utm_medium=interview-questions&utm_campaign=account_books&utm_content=account-executive#books).
 
 ---
 
