@@ -87,6 +87,7 @@ The rest are on [the general page](sales-interview-questions.md).
 
 - [Cold call script, part by part](https://salesjobs.now/learn/cold-call-script?utm_source=github&utm_medium=interview-questions)
 - [Sell me this pen: how to answer](https://salesjobs.now/learn/sell-me-this-pen?utm_source=github&utm_medium=interview-questions)
+- [Sales jobs that accept experience from other work (clinical, hospitality, service, retail, trades, military)](https://salesjobs.now/sales-jobs-from-other-work?utm_source=github&utm_medium=interview-questions&utm_campaign=transferable_work)
 - [Open sales jobs, read from the companies' own careers pages](https://salesjobs.now/?utm_source=github&utm_medium=interview-questions)
 
 Made by [SalesJobs.Now](https://salesjobs.now/?utm_source=github&utm_medium=interview-questions), a free job board for salespeople. Free to reuse with credit (CC BY 4.0). Something wrong or missing? Write to hello@salesjobs.now.
