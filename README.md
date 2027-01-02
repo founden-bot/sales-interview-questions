@@ -26,6 +26,16 @@ Practice, free: [typed interview rounds](https://salesjobs.now/sales-interview-p
 | [Remote sales jobs](remote-sales-interview-questions.md) | 9 |
 | [Any sales job](sales-interview-questions.md) | 45 |
 
+
+
+## Q1 2027 Direct-Apply US B2B SaaS Roles & Free Specialist Recruiter Introductions (Checked 2027-01-02)
+
+- **Direct-Apply US B2B SaaS Openings:** [Enterprise AE Remote US ($150k-$200k/yr)](https://salesjobs.now/jobs/enterprise-account-executive-cc36ea826c04?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Founding AE Enterprise AI NY ($140k-$180k/yr)](https://salesjobs.now/jobs/founding-account-executive-enterprise-ai-274ecedf0b20?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Enterprise AE SF ($140k-$175k/yr)](https://salesjobs.now/jobs/enterprise-account-executive-0b33863e3a4b?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [SaaS SDR NY ($70k/yr)](https://salesjobs.now/jobs/sdr-5565dcca09ec?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring)
+- **Live Remote Sales Hubs & Benchmarks:** [All Remote Sales Jobs](https://salesjobs.now/remote-sales-jobs?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Remote Enterprise AE ($150k-$380k)](https://salesjobs.now/ote/remote-enterprise-account-executive?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Remote SaaS AE](https://salesjobs.now/ote/remote-saas-account-executive?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Remote SDR/BDR](https://salesjobs.now/ote/remote-sdr?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Sales Quota Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring)
+- **Free Opt-In Recruiter Introductions & Interview Prep:** [Specialist US & EMEA B2B Sales Recruiting Firms](https://salesjobs.now/introductions?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring) · [Sales Interview, Cold-Call & OTE Negotiation Tools](https://salesjobs.now/sales-job-search-tools?utm_source=github&utm_medium=readme&utm_campaign=jan2027_q1_hiring)
+
+*Some of the links on SalesJobs.Now are from our partners. We might earn a commission if you click one.*
+
 ## The questions most jobs share
 
 ### Tell me about yourself.
