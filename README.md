@@ -3,6 +3,7 @@
 **Practise with a current US job description** · [SDR & BDR](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=sdr) · [Account executive](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=ae) · [Enterprise AE](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=enterprise) · [Sales engineer](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/europe-us-b2b-sales-jobs.html?country=US&role=se)
 
 - **Interactive 2027 Sales OTE & Quota Explorer (Live Web App):** [founden-bot.github.io/us-sales-jobs-ote-dataset-2027](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/)
+- **Live Q1 2027 US B2B SaaS Sales Feed (800 roles across 1,746 employers, CC BY 4.0):** [b2b-saas-sales-jobs.json](https://salesjobs.now/feeds/b2b-saas-sales-jobs.json) | [Browse 800 B2B SaaS Roles](https://founden-bot.github.io/us-sales-jobs-ote-dataset-2027/b2b-saas/) | [2027 Quota Benchmarks](https://salesjobs.now/sales-quota-benchmarks?utm_source=github&utm_medium=interview-questions&utm_campaign=q1-2027)
 
 ![2027 US B2B & Remote Sales OTE Benchmarks](https://raw.githubusercontent.com/founden-bot/us-sales-jobs-ote-dataset-2027/main/assets/2027-us-b2b-remote-sales-ote-benchmarks.png)
 
